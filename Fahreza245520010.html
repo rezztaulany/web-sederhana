@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Profil - Fahreza Aidil Taulany</title>
+    <style>
+      .nav {
+        text-align: center;
+      }
+      .nama {
+        text-align: center;
+        font-family: 'Gill Sans';
+        font-size: 24px;
+      }
+      body {
+        font-family:Arial, Helvetica, sans-serif;
+      }
+      a {
+        text-decoration: none;
+        color: black
+      }
+      a:visited {
+        color: black;
+      }
+      a:hover {
+        color: black;
+      }
+      a:active {
+        color: black;
+      }
+    .profile-container {
+      position: relative;
+      width: 150px;
+      height: 150px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    .profile-container img.profile {
+      width: 78%;
+      height: 78%;
+      display: auto;
+      border-radius: 50%;
+    }
+    .profile-container img.border {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      animation: spin 5s linear infinite;
+    }
+    @keyframes spin {
+      from { transform: rotate(360deg); }
+      to   { transform: rotate(0deg); }
+    }
+  </style>
+</head>
+<body>
+  <div class="profile-container">
+    <img src="Rezz.png" alt="Foto Profil" class="profile">
+    <img src="Valir.png" alt="Valir border" class="border">
+  </div>
+    <h1 class="nama">Fahreza Aidil Taulany</h1>
+    <p style="text-align:center;">Majenang, Cilacap, Majenang</p>
+    <hr>
+    <!-- Navigasi -->
+    <p>
+      <div class="nav">
+        <a href="#aboutme"> <b>About Me</b>   |
+        <a href="#hobby"> <b>Hobby</b>   |
+        <a href="#education"> <b>Education</b>   | 
+        <a href="#contact"> <b>Contact</b>
+      </div>
+    </p>
+    <!-- About Me -->
+    <h2 id="aboutme">About Me</h2>
+    <p>
+        Halo! Saya <b>Fahreza Aidil Taulany</b>, seorang <i>Mahasiswa</i> Semester 3, dengan Prodi <b>Teknik Informatika</b>, dari kampus <b>STMIK Komputama Majenang</b>. Saya memiliki minat belajar dalam dunia <b>Pemrograman</b> dan akan saya gunakan untuk membuat <B>WEB sederhana, Aplikasi, Game</B> menggunakan skill <b>Desain</b> saya.
+    </p>
+    <!-- Hobby -->
+    <h2 id="hobby">Hobby</h2>
+    <p><b>Menggambar</b>:
+        <ul>
+          <li>Manual</li>
+          <li>Digital</li>
+        </ul>
+    <p><b>Desain</b>:
+        <ul>
+          <li>Karakter</li>
+          <li>Background</li>
+        </ul>
+    </p>
+    <!-- Education -->
+    <h2 id="education">Education</h2>
+    <p><b>SD Negeri 1 Kintap</b><br>
+    2012 — 2018</p>
+    <p><b>SMP Negeri 1 Kintap</b><br>
+    2018 — 2020</p>  
+    <p><b>SMP Negeri 1 Majenang</b><br>
+    2020 — 2021</p>
+    <p><b>SMK Komputama Majenang</b><br>
+    2021 — 2024</p>
+    <!-- Contact -->
+    <h2 id="contact">Contact</h2>
+    <p><b>Email</b>: fahrezar137@gmail.com</p>
+    <p><b>WhatsApp</b>: 0821-4978-5911</p>
+    <p><b>Telepon</b>: 0877-1515-3363</p>
+    <p><b>Instagram</b>: @rezztaulany</p>
+    </p>
+</body>
+</html>
